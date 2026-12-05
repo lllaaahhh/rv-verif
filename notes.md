@@ -38,3 +38,7 @@
 - 默写 DFF、计数器；装好 RISC-V GCC 工具链，能编出 RV32I 并反汇编
 - 克隆 PicoRV32，跑通 testbench_ez，看懂 ifetch/read/write 输出和握手波形
 - 初始化 Git 仓库，分支改为 main，清理编译产物
+
+## Day 5 补充
+- HDLBits Sequential Logic：Decade counter、Rotate、Dualedge、Slow decade counter
+- 典型错误：条件用 & 而非 ||；同一信号多处驱动；使能优先级；双沿触发的搭法
