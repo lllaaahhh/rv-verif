@@ -2,3 +2,4 @@ picorv32/
 *.vcd
 sim
 ez
+*.o
