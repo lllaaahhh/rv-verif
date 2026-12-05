@@ -1,0 +1,35 @@
+# 开发日志
+
+## Day 1
+- 装好 WSL2 + iverilog + gtkwave + verilator，并把 Ubuntu 迁到 D 盘
+- 写了 counter + testbench，看懂时钟、复位、溢出回绕
+- 预测错的地方：cnt+2 溢出后是 0，不是 15
+- HDLBits：Getting Started + Basics 全部完成
+- 报错经验：assign 左边是被驱动的线（输出），右边是来源（输入）；写反会报 cannot be assigned to input
+
+## Day 2
+- 学了 Vectors：[7:0]、x[3]、x[3:0]、{a,b} 拼接，手算全对
+- HDLBits 向量题完成
+- 报错经验：
+  - `|` 是按位或，`||` 是逻辑或，位宽不同（3 位 vs 1 位）
+  - 拼接 {a, b} 必须花括号成对、项间用逗号、分号写在最后
+  - 输出波形是一条平线 → 检查这个输出有没有被 assign
+- 待办：半加器、全加器、mux
+
+## Day 3
+- 半加器、全加器、4 位和 8 位行波进位加法器
+- 补码运算、溢出判断(cin ^ cout)、if 语句与 reg
+- 把展开式写法改成 c1~c8 命名进位
+- 待办:mux 题;明天学时序电路
+
+## Day 3
+- 半加器、全加器、4 位和 8 位行波进位加法器
+- 补码运算、溢出判断(cin ^ cout)、if 语句与 reg
+- 把展开式写法改成 c1~c8 命名进位
+- 待办:mux 题;明天学时序电路
+
+## Day 4
+- 时序电路:D 触发器、同步/异步复位、移位寄存器、4 位计数器
+- 理解:同步复位看敏感列表里有没有复位信号;时序逻辑里不写 else = 保持
+- 常数带位宽:cnt + 4'd1(也可写 1'b1,靠自动扩展,但不推荐)
+- 做完:Latches and Flip-Flops、Shift4、Four-bit binary counter
