@@ -33,3 +33,8 @@
 - 理解:同步复位看敏感列表里有没有复位信号;时序逻辑里不写 else = 保持
 - 常数带位宽:cnt + 4'd1(也可写 1'b1,靠自动扩展,但不推荐)
 - 做完:Latches and Flip-Flops、Shift4、Four-bit binary counter
+
+## Day 5
+- 默写 DFF、计数器；装好 RISC-V GCC 工具链，能编出 RV32I 并反汇编
+- 克隆 PicoRV32，跑通 testbench_ez，看懂 ifetch/read/write 输出和握手波形
+- 初始化 Git 仓库，分支改为 main，清理编译产物
