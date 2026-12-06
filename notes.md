@@ -42,3 +42,8 @@
 ## Day 5 补充
 - HDLBits Sequential Logic：Decade counter、Rotate、Dualedge、Slow decade counter
 - 典型错误：条件用 & 而非 ||；同一信号多处驱动；使能优先级；双沿触发的搭法
+
+## Day 6
+- 自动判断 testbench：参考模型 + 逐拍比对 + 错误统计
+- 理解：PASS 不等于无 bug，测得不够多 bug 就藏得住；比较用 !==
+- 配置 GitHub，推送成功：github.com/lllaaahhh/rv-verif
