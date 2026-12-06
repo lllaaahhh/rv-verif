@@ -62,3 +62,8 @@
 - 用 RISCV_FORMAL 编译 PicoRV32，接 rvfi_* 信号，每条指令退休打印一行
 - 自编 6 条指令程序，日志与手算一致（x3=12，beq 跳回 0）
 - 约定：不写寄存器的指令 rd_addr=0、rd_wdata=0
+
+## Day 7 补充 2
+- 编译安装 Spike 1.1.1-dev（装在 ~/spike）
+- 遇到的问题：浅克隆不带子模块（git submodule update 单独拉）；
+  编译警告被当错误（configure 加 CXXFLAGS="-Wno-error"）
