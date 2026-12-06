@@ -52,3 +52,8 @@
 - 自动判断 testbench：参考模型 + 逐拍比对 + 错误统计
 - 理解：PASS 不等于无 bug，测得不够多 bug 就藏得住；比较用 !==
 - 配置 GitHub，推送成功：github.com/lllaaahhh/rv-verif
+
+## Day 7
+- 手工拆解 RV32I 机器码：R(add/sub)、I(addi)、S(sw)、B(beq)
+- 理解：寄存器字段是 5 位编号；S/B 型立即数被拆分存放；B 型最低位恒 0
+- 小偏移测不出立即数高位拼接错误，随机测试要覆盖大偏移和负偏移
