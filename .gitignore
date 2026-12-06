@@ -3,3 +3,6 @@ picorv32/
 sim
 ez
 *.o
+riscv-isa-sim/
+rvfi
+*.elf
