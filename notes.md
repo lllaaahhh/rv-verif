@@ -73,3 +73,9 @@
 - 写出 parse_spike.py，把 Spike 日志转成 pc / insn / rd / val
 - 问题：tohost 退出没生效，改用"遇到自跳转 0x0000006f 即结束"的规则
 - 注意：la/auipc 结果依赖基址，比对用的程序要避开
+
+## Day 8
+- Spike 跑通，读懂 --log-commits 格式（引导代码、写寄存器、写内存、伪指令展开）
+- 写出 parse_spike.py，把 Spike 日志转成 pc / insn / rd / val
+- 问题：tohost 退出没生效，改用"遇到自跳转 0x0000006f 即结束"的规则
+- 注意：la/auipc 结果依赖基址，比对用的程序要避开
